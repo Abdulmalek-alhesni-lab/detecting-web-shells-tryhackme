@@ -290,3 +290,16 @@ Use cat to investigate the web shell code and find the flag.
 **Answer:** THM{W3b_S3ll_Int3rnals}
 
 Finally I completed the lab successfully .
+
+## Original Source and Attribution
+Original Author: Sampana
+Original Documentation:
+https://medium.com/@sampanaacresth03/tryhackme-writeup-detecting-web-shell-047d4fa01996
+
+The original documentation belongs to its respective author. Refer to the original publication for its screenshots and walkthrough. Any reused material must comply with the author's applicable licence or permission.
+## Attribution
+A huge credit to Sampana for creating the original documentation featured in this repository!
+
+I have completed this learning path myself and am sharing these materials here as evidence of my course completion and to track my personal learning journey.
+
+Thanks for reading.
